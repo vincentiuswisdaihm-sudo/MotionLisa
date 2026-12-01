@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MotionLisa creative brief (Stage 1)",
+  "type": "object",
+  "required": ["projectId", "product", "objective", "audience", "platform", "angle", "facts"],
+  "properties": {
+    "projectId": { "type": "string", "minLength": 1 },
+    "product": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "url": { "type": "string" },
+        "price": { "type": "string" },
+        "mechanism": { "type": "string" },
+        "usp": { "type": "string" }
+      }
+    },
+    "objective": { "enum": ["awareness", "consideration", "conversion", "education", "brand"] },
+    "audience": {
+      "type": "object",
+      "required": ["who", "awareness"],
+      "properties": {
+        "who": { "type": "string" },
+        "awareness": { "enum": ["unaware", "problem-aware", "solution-aware", "product-aware", "most-aware"] },
+        "painPoints": { "type": "array", "items": { "type": "string" } },
+        "desiredOutcome": { "type": "string" },
+        "objections": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "platform": { "type": "string" },
+    "positioning": { "type": "string" },
+    "emotion": { "type": "string" },
+    "angle": { "type": "string", "minLength": 1 },
+    "framework": { "type": "string" },
+    "hook": { "type": "string" },
+    "facts": {
+      "type": "object",
+      "required": ["verified", "assumptions", "suggestions"],
+      "properties": {
+        "verified": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["claim", "source"],
+            "properties": { "claim": { "type": "string" }, "source": { "type": "string" } }
+          }
+        },
+        "assumptions": { "type": "array", "items": { "type": "string" } },
+        "suggestions": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "angles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "angle", "hook"],
+        "properties": {
+          "id": { "type": "string" },
+          "angle": { "type": "string" },
+          "hook": { "type": "string" },
+          "hookPattern": { "type": "string" },
+          "framework": { "type": "string" },
+          "scores": { "$ref": "#/$defs/hookScores" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "hookScores": {
+      "type": "object",
+      "properties": {
+        "clarity": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "relevance": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "curiosity": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "specificity": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "credibility": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "visualPotential": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "audienceFit": { "type": "integer", "minimum": 1, "maximum": 5 }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "hyperframesVersion": "0.10.4",
+  "gsapVersion": "3.15.0",
+  "project": {
+    "duration": 30,
+    "format": "9:16",
+    "fps": 30,
+    "modes": ["motion-ads"],
+    "scriptMode": "collaborative",
+    "voiceProvider": "none",
+    "language": "id-ID",
+    "platform": "meta-ads",
+    "objective": "conversion",
+    "visualStyle": "modern-dr-ads"
+  },
+  "render": { "previewQuality": "draft", "finalQuality": "delivery", "workers": "auto" },
+  "audio": { "targetLUFS": -14, "maxTruePeakDBFS": -1, "musicUnderVoiceVolume": 0.25 },
+  "safeArea": { "titleSafePct": 80, "actionSafePct": 90, "reelsTopPct": 14, "reelsBottomPct": 20 }
+}

@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "note": "Third-party tools are fetched at a pinned commit into the MotionLisa data dir (MOTIONLISA_DATA, default ~/.motionlisa). Nothing is installed globally. Commits verified in Phase 0 (2026-12-01).",
+  "integrations": [
+    { "id": "hyperframes-cli", "kind": "cli", "required": true, "license": "Apache-2.0", "package": "hyperframes", "version": "0.10.4", "setup": "npx-cache", "check": "npx --yes hyperframes@0.10.4 --version" },
+    { "id": "hyperframes-skills", "kind": "skills", "required": true, "license": "Apache-2.0", "repo": "https://github.com/heygen-com/hyperframes", "ref": "9292cfb", "sparse": ["skills"], "dest": "skills/hyperframes", "entry": "skills/hyperframes/skills/hyperframes/SKILL.md" },
+    { "id": "gsap", "kind": "vendor", "required": false, "license": "GSAP standard license (free incl. commercial)", "package": "gsap", "version": "3.15.0", "dest": "vendor/gsap.min.js" },
+    { "id": "gsap-skills", "kind": "skills", "required": false, "license": "MIT", "repo": "https://github.com/greensock/gsap-skills", "ref": "aed9cfd", "dest": "skills/gsap", "entry": "skills/gsap/skills/gsap-timeline/SKILL.md" },
+    { "id": "animate", "kind": "skills", "required": false, "license": "MIT", "repo": "https://github.com/emilkowalski/skills", "ref": "cdc447a", "dest": "skills/emil", "entry": "skills/emil/skills/animation-vocabulary/SKILL.md", "role": "reference only (UI motion principles)" },
+    { "id": "claude-design-skills", "kind": "skills", "required": false, "license": "MIT", "repo": "https://github.com/freshtechbro/claudedesignskills", "ref": "1da73fe", "dest": "skills/claudedesign", "entry": "skills/claudedesign/plugins/bundles/core-3d-animation/skills/threejs-webgl/SKILL.md", "use": ["threejs-webgl", "lottie-animations", "modern-web-design"] },
+    { "id": "text-to-lottie", "kind": "tool", "required": false, "license": "MIT", "repo": "https://github.com/diffusionstudio/lottie", "ref": "3c72912", "dest": "tools/lottie", "entry": "tools/lottie/skills/text-to-lottie/SKILL.md", "postInstall": ["npm", "install", "--no-audit", "--no-fund"] },
+    { "id": "wiggle", "kind": "tool", "required": false, "license": "Apache-2.0", "repo": "https://github.com/talknerdytome-labs/wiggle-claude-skill", "ref": "134544b", "dest": "tools/wiggle", "entry": "tools/wiggle/SKILL.md", "python": { "venv": "venvs/wiggle", "requirements": "tools/wiggle/requirements.txt" } },
+    { "id": "real-sfx", "kind": "tool", "required": false, "license": "Scripts MIT; uisfx code MIT + sounds CC0 (per README)", "repo": "https://github.com/Clipwing/skills", "ref": "edbefcb", "sparse": ["skills/real-sfx"], "dest": "tools/clipwing", "entry": "tools/clipwing/skills/real-sfx/SKILL.md", "postInstallPython": ["skills/real-sfx/scripts/setup.py", "init", "--uisfx", "--force"] },
+    { "id": "earshot", "kind": "python", "required": false, "license": "MIT", "repo": "https://github.com/Leonxlnx/earshot", "ref": "7a7f7c5", "dest": "tools/earshot", "entry": "tools/earshot/skills/earshot/SKILL.md", "python": { "venv": "venvs/earshot", "pip": "earshot @ git+https://github.com/Leonxlnx/earshot@7a7f7c5" }, "bin": "venvs/earshot/bin/earshot" },
+    { "id": "gemini-tts", "kind": "api", "required": false, "paid": true, "via": "hyperframes media-use (provider: gemini)", "env": ["GEMINI_API_KEY", "GOOGLE_API_KEY"] },
+    { "id": "elevenlabs", "kind": "api", "required": false, "paid": true, "via": "hyperframes media-use (provider: elevenlabs)", "env": ["ELEVENLABS_API_KEY"] },
+    { "id": "openverse", "kind": "api", "required": false, "paid": false, "via": "hyperframes media-use (SFX/BGM retrieval)" },
+    { "id": "ffmpeg", "kind": "binary", "required": true, "check": "ffmpeg -version" },
+    { "id": "ffprobe", "kind": "binary", "required": true, "check": "ffprobe -version" },
+    { "id": "yt-dlp", "kind": "binary", "required": false, "check": "yt-dlp --version" }
+  ]
+}

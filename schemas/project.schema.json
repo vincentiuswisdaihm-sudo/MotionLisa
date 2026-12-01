@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MotionLisa project state",
+  "type": "object",
+  "required": ["id", "name", "createdAt", "phase", "config", "gates", "artifacts", "history"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "name": { "type": "string" },
+    "createdAt": { "type": "string" },
+    "updatedAt": { "type": "string" },
+    "phase": {
+      "enum": ["DRAFT", "RESEARCH", "STRATEGY", "SCRIPT", "STORYBOARD", "PRODUCTION", "PREVIEW", "REVIEW", "FINAL_RENDER", "COMPLETED", "BLOCKED", "FAILED", "REVISION_REQUIRED"]
+    },
+    "config": {
+      "type": "object",
+      "required": ["duration", "format", "width", "height", "fps", "modes", "scriptMode", "language"],
+      "properties": {
+        "duration": { "type": "number", "exclusiveMinimum": 0 },
+        "format": { "enum": ["9:16", "1:1", "16:9", "4:5"] },
+        "width": { "type": "integer" },
+        "height": { "type": "integer" },
+        "fps": { "type": "integer" },
+        "modes": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "scriptMode": { "enum": ["autonomous", "collaborative", "reference", "script-to-video", "creative-testing"] },
+        "workflow": { "enum": ["audio-first", "visual-first"] },
+        "visualStyle": { "type": "string" },
+        "voiceProvider": { "enum": ["none", "gemini", "elevenlabs", "recording", "kokoro"] },
+        "voiceProfile": { "type": "string" },
+        "language": { "type": "string" },
+        "platform": { "type": "string" },
+        "objective": { "type": "string" },
+        "skipGates": { "type": "array", "items": { "type": "integer" } }
+      }
+    },
+    "gates": { "type": "object" },
+    "artifacts": { "type": "object" },
+    "approvals": { "type": "object" },
+    "assets": { "type": "array" },
+    "errors": { "type": "array" },
+    "renders": { "type": "array" },
+    "history": { "type": "array" }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MotionLisa quality report",
+  "type": "object",
+  "required": ["projectId", "createdAt", "summary", "checks"],
+  "properties": {
+    "projectId": { "type": "string" },
+    "createdAt": { "type": "string" },
+    "summary": {
+      "type": "object",
+      "required": ["pass", "warning", "fail", "criticalFail"],
+      "properties": {
+        "pass": { "type": "integer" },
+        "warning": { "type": "integer" },
+        "fail": { "type": "integer" },
+        "criticalFail": { "type": "integer" }
+      }
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["category", "id", "status", "detail"],
+        "properties": {
+          "category": { "enum": ["script", "visual", "motion", "audio", "technical", "commercial"] },
+          "id": { "type": "string" },
+          "status": { "enum": ["PASS", "WARNING", "FAIL"] },
+          "critical": { "type": "boolean" },
+          "detail": { "type": "string" },
+          "source": { "enum": ["automated", "reviewer"] }
+        }
+      }
+    }
+  }
+}

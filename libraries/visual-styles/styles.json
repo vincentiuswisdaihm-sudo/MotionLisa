@@ -1,0 +1,477 @@
+{
+  "version": "1.0",
+  "note": "Palette & font tokens per style. Fonts are HyperFrames bundled families.",
+  "styles": [
+    {
+      "id": "minimalist",
+      "name": "Minimalist",
+      "palette": {
+        "ground": "#F4F3EF",
+        "ink": "#141414",
+        "accent": "#E4572E",
+        "surface": "#FFFFFF",
+        "muted": "#6C6C6C"
+      },
+      "fonts": {
+        "display": "Inter",
+        "body": "Inter"
+      },
+      "radius": 8,
+      "motion": {
+        "ease": "power3.out",
+        "preset": "text-reveal",
+        "transition": "cut"
+      },
+      "texture": "none",
+      "audio": "Piano/ambient tipis, SFX halus",
+      "useCases": "Produk premium, pengumuman, brand tenang",
+      "antiPatterns": [
+        "Terlalu banyak elemen per frame",
+        "Lebih dari 1 warna aksen"
+      ]
+    },
+    {
+      "id": "corporate",
+      "name": "Corporate",
+      "palette": {
+        "ground": "#FFFFFF",
+        "ink": "#0F2A44",
+        "accent": "#1F7AE0",
+        "surface": "#EEF3F8",
+        "muted": "#5B6B7B"
+      },
+      "fonts": {
+        "display": "Montserrat",
+        "body": "Open Sans"
+      },
+      "radius": 10,
+      "motion": {
+        "ease": "power2.out",
+        "preset": "staggered-entry",
+        "transition": "slide-left"
+      },
+      "texture": "grid",
+      "audio": "Corporate uplifting 100-110 BPM",
+      "useCases": "B2B, laporan, rekrutmen, instansi",
+      "antiPatterns": [
+        "Stock-photo generik",
+        "Teks paragraf panjang"
+      ]
+    },
+    {
+      "id": "editorial",
+      "name": "Editorial",
+      "palette": {
+        "ground": "#FAF7F2",
+        "ink": "#1A1A1A",
+        "accent": "#C8102E",
+        "surface": "#FFFFFF",
+        "muted": "#6E6A64"
+      },
+      "fonts": {
+        "display": "Playfair Display",
+        "body": "Lato"
+      },
+      "radius": 0,
+      "motion": {
+        "ease": "power4.out",
+        "preset": "text-reveal",
+        "transition": "wipe"
+      },
+      "texture": "grain",
+      "audio": "Minimal, ketukan pelan",
+      "useCases": "Konten edukasi mendalam, opini, kurasi",
+      "antiPatterns": [
+        "Serif + italic + label monospace sekaligus (default terlarang HyperFrames)"
+      ]
+    },
+    {
+      "id": "saas-motion",
+      "name": "SaaS Motion",
+      "palette": {
+        "ground": "#F5F7FB",
+        "ink": "#0B1220",
+        "accent": "#3D5AFE",
+        "surface": "#FFFFFF",
+        "muted": "#5C6B80"
+      },
+      "fonts": {
+        "display": "Inter",
+        "body": "Inter"
+      },
+      "radius": 16,
+      "motion": {
+        "ease": "expo.out",
+        "preset": "ui-interaction",
+        "transition": "slide-up"
+      },
+      "texture": "dots",
+      "audio": "Clicky UI SFX, beat ringan",
+      "useCases": "Demo aplikasi, dashboard, spreadsheet",
+      "antiPatterns": [
+        "Mockup palsu fitur yang tidak ada",
+        "Kursor bergerak tanpa tujuan"
+      ]
+    },
+    {
+      "id": "premium-cinematic",
+      "name": "Premium Cinematic",
+      "palette": {
+        "ground": "#101010",
+        "ink": "#F2EDE4",
+        "accent": "#C9A227",
+        "surface": "#1C1C1C",
+        "muted": "#8C857A"
+      },
+      "fonts": {
+        "display": "Oswald",
+        "body": "Inter"
+      },
+      "radius": 4,
+      "motion": {
+        "ease": "power2.inOut",
+        "preset": "product-reveal",
+        "transition": "fade"
+      },
+      "texture": "grain",
+      "audio": "Pad sinematik, impact, riser",
+      "useCases": "Product reveal, launch, brand film",
+      "antiPatterns": [
+        "Glow/lens flare dekoratif",
+        "Void hitam dengan objek kecil di tengah"
+      ]
+    },
+    {
+      "id": "kinetic-typography",
+      "name": "Kinetic Typography",
+      "palette": {
+        "ground": "#F2F0E9",
+        "ink": "#111111",
+        "accent": "#E64500",
+        "surface": "#FFFFFF",
+        "muted": "#676767"
+      },
+      "fonts": {
+        "display": "Archivo Black",
+        "body": "Inter"
+      },
+      "radius": 0,
+      "motion": {
+        "ease": "expo.out",
+        "preset": "kinetic-type",
+        "transition": "cut"
+      },
+      "texture": "none",
+      "audio": "Beat tegas 110-128 BPM, whoosh per kata kunci",
+      "useCases": "Hook ads, quote, statement",
+      "antiPatterns": [
+        "Teks bergerak saat sedang dibaca",
+        "Semua kata animasi sama"
+      ]
+    },
+    {
+      "id": "flat-illustration",
+      "name": "Flat Illustration",
+      "palette": {
+        "ground": "#FFF4E0",
+        "ink": "#2D2A32",
+        "accent": "#D85A5A",
+        "surface": "#FFFFFF",
+        "muted": "#6A6770"
+      },
+      "fonts": {
+        "display": "Poppins",
+        "body": "Nunito"
+      },
+      "radius": 24,
+      "motion": {
+        "ease": "back.out(1.6)",
+        "preset": "staggered-entry",
+        "transition": "slide-up"
+      },
+      "texture": "none",
+      "audio": "Ukulele/marimba ceria, pop SFX",
+      "useCases": "Explainer, edukasi ringan",
+      "antiPatterns": [
+        "Ilustrasi tanpa makna cerita",
+        "Ikon dekoratif berlebihan"
+      ]
+    },
+    {
+      "id": "cartoon-2d",
+      "name": "2D Cartoon",
+      "palette": {
+        "ground": "#BDE0FE",
+        "ink": "#1D1D1D",
+        "accent": "#FFB703",
+        "surface": "#FFFFFF",
+        "muted": "#55626A"
+      },
+      "fonts": {
+        "display": "Nunito",
+        "body": "Nunito"
+      },
+      "radius": 28,
+      "motion": {
+        "ease": "back.out(1.8)",
+        "preset": "staggered-entry",
+        "transition": "zoom"
+      },
+      "texture": "none",
+      "audio": "Cartoon SFX, boing, pop",
+      "useCases": "Karakter, maskot, storytelling anak",
+      "antiPatterns": [
+        "Karakter berhak cipta",
+        "Gerak tanpa antisipasi"
+      ],
+      "accentUse": "fill-only (kontras teks kuning < 3:1 di atas latar terang; pakai sebagai blok/latar, teks ink di atasnya)"
+    },
+    {
+      "id": "3d-product",
+      "name": "3D Product Visualization",
+      "palette": {
+        "ground": "#E9E6E1",
+        "ink": "#151515",
+        "accent": "#0979EB",
+        "surface": "#FFFFFF",
+        "muted": "#606060"
+      },
+      "fonts": {
+        "display": "Montserrat",
+        "body": "Inter"
+      },
+      "radius": 12,
+      "motion": {
+        "ease": "power3.inOut",
+        "preset": "rotate-3d",
+        "transition": "fade"
+      },
+      "texture": "none",
+      "audio": "Riser + impact halus",
+      "useCases": "Product showcase, packaging",
+      "antiPatterns": [
+        "Objek melayang tanpa bayangan kontak"
+      ]
+    },
+    {
+      "id": "infographic",
+      "name": "Infographic",
+      "palette": {
+        "ground": "#FFFFFF",
+        "ink": "#1B1B1B",
+        "accent": "#00A676",
+        "surface": "#F1F5F4",
+        "muted": "#6B7280"
+      },
+      "fonts": {
+        "display": "Montserrat",
+        "body": "Inter"
+      },
+      "radius": 8,
+      "motion": {
+        "ease": "power2.out",
+        "preset": "chart-bars",
+        "transition": "slide-left"
+      },
+      "texture": "grid",
+      "audio": "Tick/counter SFX, beat netral",
+      "useCases": "Statistik, perbandingan, laporan",
+      "antiPatterns": [
+        "Grid KPI 3 kartu (default terlarang)",
+        "Angka tanpa sumber"
+      ]
+    },
+    {
+      "id": "collage",
+      "name": "Collage",
+      "palette": {
+        "ground": "#EFE9DD",
+        "ink": "#1E1E1E",
+        "accent": "#E63946",
+        "surface": "#FFFFFF",
+        "muted": "#64606C"
+      },
+      "fonts": {
+        "display": "League Gothic",
+        "body": "Lato"
+      },
+      "radius": 0,
+      "motion": {
+        "ease": "power4.out",
+        "preset": "morph",
+        "transition": "wipe"
+      },
+      "texture": "grain",
+      "audio": "Paper/foley SFX, perkusi",
+      "useCases": "Explainer opini, sejarah, budaya",
+      "antiPatterns": [
+        "Aset tanpa lisensi"
+      ]
+    },
+    {
+      "id": "documentary",
+      "name": "Documentary",
+      "palette": {
+        "ground": "#151513",
+        "ink": "#EDEBE6",
+        "accent": "#F2C14E",
+        "surface": "#22221F",
+        "muted": "#9A968C"
+      },
+      "fonts": {
+        "display": "EB Garamond",
+        "body": "Lato"
+      },
+      "radius": 0,
+      "motion": {
+        "ease": "sine.inOut",
+        "preset": "smooth-zoom",
+        "transition": "fade"
+      },
+      "texture": "grain",
+      "audio": "Ambient, drone pelan",
+      "useCases": "Cerita nyata, studi kasus",
+      "antiPatterns": [
+        "Musik dramatis berlebihan"
+      ]
+    },
+    {
+      "id": "modern-dr-ads",
+      "name": "Modern Direct Response Ads",
+      "palette": {
+        "ground": "#FFFFFF",
+        "ink": "#111827",
+        "accent": "#FF5A1F",
+        "surface": "#FFF4EC",
+        "muted": "#6B7280"
+      },
+      "fonts": {
+        "display": "Archivo Black",
+        "body": "Inter"
+      },
+      "radius": 14,
+      "motion": {
+        "ease": "expo.out",
+        "preset": "kinetic-type",
+        "transition": "cut"
+      },
+      "texture": "none",
+      "audio": "Beat cepat 120+ BPM, whoosh, pop, ding CTA",
+      "useCases": "Meta/TikTok ads konversi",
+      "antiPatterns": [
+        "Klaim tanpa bukti",
+        "Clickbait tidak sesuai isi",
+        "CTA lebih dari 1"
+      ]
+    },
+    {
+      "id": "brutalist",
+      "name": "Brutalist",
+      "palette": {
+        "ground": "#FFFFFF",
+        "ink": "#000000",
+        "accent": "#FFE600",
+        "surface": "#F0F0F0",
+        "muted": "#555555"
+      },
+      "fonts": {
+        "display": "Space Mono",
+        "body": "Space Mono"
+      },
+      "radius": 0,
+      "motion": {
+        "ease": "steps(6)",
+        "preset": "kinetic-type",
+        "transition": "cut"
+      },
+      "texture": "none",
+      "audio": "Glitch/industrial",
+      "useCases": "Brand berani, kreatif, Gen Z",
+      "antiPatterns": [
+        "Kurang kontras keterbacaan"
+      ],
+      "accentUse": "fill-only (blok kuning dengan teks hitam)"
+    },
+    {
+      "id": "glassmorphism",
+      "name": "Glassmorphism (hanya bila brand memakainya)",
+      "palette": {
+        "ground": "#E8EEF6",
+        "ink": "#0E1B2C",
+        "accent": "#5481EB",
+        "surface": "#FFFFFF",
+        "muted": "#596A7F"
+      },
+      "fonts": {
+        "display": "Outfit",
+        "body": "Inter"
+      },
+      "radius": 22,
+      "motion": {
+        "ease": "power3.out",
+        "preset": "staggered-entry",
+        "transition": "fade"
+      },
+      "texture": "none",
+      "audio": "Soft synth",
+      "useCases": "Fintech/app yang memang memakai glass UI",
+      "antiPatterns": [
+        "Dipakai sebagai default (dilarang HyperFrames kecuali brand memakainya)"
+      ]
+    },
+    {
+      "id": "retro-motion",
+      "name": "Retro Motion",
+      "palette": {
+        "ground": "#F6E7C1",
+        "ink": "#2B2118",
+        "accent": "#D1495B",
+        "surface": "#FFF8E7",
+        "muted": "#6D6053"
+      },
+      "fonts": {
+        "display": "League Gothic",
+        "body": "Nunito"
+      },
+      "radius": 6,
+      "motion": {
+        "ease": "back.out(1.4)",
+        "preset": "staggered-entry",
+        "transition": "wipe"
+      },
+      "texture": "dots",
+      "audio": "Funk/disco loop, vinyl crackle",
+      "useCases": "Promo nostalgia, event",
+      "antiPatterns": [
+        "Tekstur berlebihan menutupi teks"
+      ]
+    },
+    {
+      "id": "playful-motion",
+      "name": "Playful Motion",
+      "palette": {
+        "ground": "#FFF7EC",
+        "ink": "#1F1F1F",
+        "accent": "#7C4DFF",
+        "surface": "#FFFFFF",
+        "muted": "#707070"
+      },
+      "fonts": {
+        "display": "Poppins",
+        "body": "Nunito"
+      },
+      "radius": 24,
+      "motion": {
+        "ease": "back.out(1.7)",
+        "preset": "cta-pulse",
+        "transition": "zoom"
+      },
+      "texture": "none",
+      "audio": "Bouncy pop, xylophone",
+      "useCases": "Produk konsumer, edukasi anak, lifestyle",
+      "antiPatterns": [
+        "Spring pada opacity/warna"
+      ]
+    }
+  ]
+}

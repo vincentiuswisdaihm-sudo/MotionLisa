@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MotionLisa master script (Stage 2)",
+  "type": "object",
+  "required": ["projectId", "framework", "language", "beats", "cta", "claims"],
+  "properties": {
+    "projectId": { "type": "string" },
+    "framework": { "type": "string" },
+    "language": { "type": "string" },
+    "targetDuration": { "type": "number", "exclusiveMinimum": 0 },
+    "estimatedDuration": { "type": "number" },
+    "voiceOver": { "type": "boolean" },
+    "beats": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "role"],
+        "properties": {
+          "id": { "type": "string" },
+          "role": { "enum": ["hook", "opening", "problem", "tension", "value", "story", "demo", "benefits", "evidence", "objection", "cta", "outro"] },
+          "vo": { "type": "string" },
+          "onScreen": { "type": "string" },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "cta": { "type": "string", "minLength": 1 },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text", "status"],
+        "properties": {
+          "text": { "type": "string" },
+          "status": { "enum": ["verified", "assumption", "removed"] },
+          "source": { "type": "string" }
+        }
+      }
+    }
+  }
+}

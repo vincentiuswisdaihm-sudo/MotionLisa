@@ -1,0 +1,404 @@
+{
+  "version": "1.0",
+  "projectId": "test-a-kinetic",
+  "title": "Test A — Kinetic Typography (tanpa VO)",
+  "format": "9:16",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": 15,
+    "quality": "delivery",
+    "thumbnailAt": 1.6
+  },
+  "style": {
+    "id": "kinetic-typography"
+  },
+  "variables": [
+    {
+      "id": "brand",
+      "type": "string",
+      "label": "Brand",
+      "default": "MotionLisa"
+    },
+    {
+      "id": "cta",
+      "type": "string",
+      "label": "CTA",
+      "default": "Mulai dari brief"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01-hook",
+      "objective": "Hook: tantangan biaya video",
+      "start": 0,
+      "duration": 3,
+      "transition": {
+        "in": "cut"
+      },
+      "layers": [
+        {
+          "id": "s01-kicker",
+          "type": "text",
+          "role": "label",
+          "text": "TANPA KAMERA. TANPA STUDIO.",
+          "box": [
+            11.5,
+            17,
+            70,
+            4
+          ],
+          "color": "muted",
+          "start": 0.1,
+          "motion": {
+            "preset": "text-reveal",
+            "duration": 0.45
+          },
+          "align": "start",
+          "size": 34
+        },
+        {
+          "id": "s01-title",
+          "type": "text",
+          "role": "display",
+          "size": 112,
+          "text": "Video iklan\nbukan lagi\nsoal mahal.",
+          "highlight": [
+            "mahal."
+          ],
+          "box": [
+            11.5,
+            22,
+            70,
+            21
+          ],
+          "align": "start",
+          "start": 0,
+          "motion": {
+            "preset": "smooth-zoom",
+            "scale": 1.04
+          }
+        },
+        {
+          "id": "s01-bar",
+          "type": "shape",
+          "shape": "line",
+          "fill": "accent",
+          "box": [
+            11.5,
+            45,
+            30,
+            1.2
+          ],
+          "start": 0.4,
+          "motion": {
+            "preset": "morph",
+            "duration": 0.6
+          }
+        },
+        {
+          "id": "s01-blob",
+          "type": "shape",
+          "shape": "circle",
+          "fill": "accent",
+          "box": [
+            48,
+            70,
+            80,
+            45
+          ],
+          "start": 0.6,
+          "motion": {
+            "preset": "morph",
+            "duration": 0.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "s02-problem",
+      "objective": "Masalah: brief ke video butuh banyak orang",
+      "start": 3,
+      "duration": 3.4,
+      "transition": {
+        "in": "slide-up",
+        "duration": 0.35
+      },
+      "background": {
+        "color": "ink"
+      },
+      "layers": [
+        {
+          "id": "s02-title",
+          "type": "text",
+          "role": "headline",
+          "text": "Brief → script → desain → animasi → audio",
+          "color": "ground",
+          "box": [
+            11.5,
+            16,
+            70,
+            17
+          ],
+          "start": 0,
+          "motion": {
+            "preset": "text-reveal"
+          },
+          "align": "start",
+          "size": 78
+        },
+        {
+          "id": "s02-count",
+          "type": "counter",
+          "from": 0,
+          "to": 5,
+          "suffix": " tahap",
+          "size": 150,
+          "box": [
+            11.5,
+            34,
+            70,
+            9.5
+          ],
+          "start": 0.6,
+          "motion": {
+            "preset": "number-counter",
+            "duration": 1.0
+          },
+          "align": "start"
+        },
+        {
+          "id": "s02-sub",
+          "type": "text",
+          "role": "body",
+          "text": "Biasanya dikerjakan tim berbeda.",
+          "color": "ground",
+          "box": [
+            11.5,
+            47,
+            60,
+            8
+          ],
+          "start": 1.2,
+          "motion": {
+            "preset": "fade"
+          },
+          "align": "start",
+          "size": 50
+        }
+      ]
+    },
+    {
+      "id": "s03-solution",
+      "objective": "Solusi: satu alur, dirender lokal",
+      "start": 6.4,
+      "duration": 3.4,
+      "transition": {
+        "in": "slide-left",
+        "duration": 0.4
+      },
+      "layers": [
+        {
+          "id": "s03-block",
+          "type": "shape",
+          "shape": "rect",
+          "fill": "ink",
+          "box": [
+            -10,
+            72,
+            120,
+            40
+          ],
+          "start": 0,
+          "motion": {
+            "preset": "text-reveal",
+            "duration": 0.7
+          }
+        },
+        {
+          "id": "s03-title",
+          "type": "text",
+          "role": "headline",
+          "text": "{{brand}} merangkum semuanya",
+          "highlight": [
+            "motionlisa"
+          ],
+          "box": [
+            11.5,
+            16,
+            70,
+            16
+          ],
+          "start": 0.1,
+          "motion": {
+            "preset": "kinetic-type",
+            "stagger": 0.07
+          },
+          "align": "start",
+          "size": 96
+        },
+        {
+          "id": "s03-list",
+          "type": "list",
+          "items": [
+            "Strategi & hook",
+            "Script & storyboard",
+            "Motion GSAP",
+            "Render HyperFrames lokal"
+          ],
+          "box": [
+            11.5,
+            35,
+            60,
+            28
+          ],
+          "start": 0.7,
+          "motion": {
+            "preset": "staggered-entry",
+            "stagger": 0.18,
+            "direction": "left",
+            "distance": 50
+          },
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "s04-proof",
+      "objective": "Bukti: biaya token video generatif",
+      "start": 9.8,
+      "duration": 2.4,
+      "transition": {
+        "in": "zoom",
+        "duration": 0.35
+      },
+      "layers": [
+        {
+          "id": "s04-label",
+          "type": "text",
+          "role": "label",
+          "text": "TOKEN VIDEO GENERATIF",
+          "box": [
+            11.5,
+            17,
+            70,
+            4
+          ],
+          "color": "muted",
+          "start": 0.05,
+          "motion": {
+            "preset": "fade"
+          },
+          "align": "start",
+          "size": 36
+        },
+        {
+          "id": "s04-chart",
+          "type": "chart",
+          "data": [
+            {
+              "label": "API video",
+              "value": 100,
+              "color": "muted"
+            },
+            {
+              "label": "MotionLisa",
+              "value": 0
+            }
+          ],
+          "box": [
+            11.5,
+            23,
+            60,
+            31
+          ],
+          "start": 0.2,
+          "motion": {
+            "preset": "chart-bars",
+            "stagger": 0.2
+          }
+        },
+        {
+          "id": "s04-note",
+          "type": "text",
+          "role": "body",
+          "text": "Render di komputer sendiri.",
+          "box": [
+            11.5,
+            57,
+            60,
+            7
+          ],
+          "start": 0.6,
+          "motion": {
+            "preset": "text-reveal"
+          },
+          "align": "start",
+          "size": 50
+        }
+      ]
+    },
+    {
+      "id": "s05-cta",
+      "objective": "CTA",
+      "start": 12.2,
+      "duration": 2.8,
+      "transition": {
+        "in": "fade",
+        "duration": 0.3
+      },
+      "background": {
+        "color": "accent"
+      },
+      "layers": [
+        {
+          "id": "s05-title",
+          "type": "text",
+          "role": "display",
+          "size": 136,
+          "text": "Brief masuk.\nVideo keluar.",
+          "color": "ink",
+          "box": [
+            11.5,
+            17,
+            70,
+            25
+          ],
+          "start": 0.05,
+          "motion": {
+            "preset": "kinetic-type",
+            "stagger": 0.08
+          },
+          "align": "start"
+        },
+        {
+          "id": "s05-cta",
+          "type": "cta",
+          "text": "{{cta}}",
+          "sub": "Katalisa Labs",
+          "background": "ink",
+          "color": "ground",
+          "box": [
+            11.5,
+            45,
+            60,
+            17
+          ],
+          "start": 0.5,
+          "motion": {
+            "preset": "cta-pulse",
+            "pulses": 1
+          },
+          "size": 58
+        }
+      ]
+    }
+  ],
+  "assets": [],
+  "platforms": [
+    "reels",
+    "tiktok",
+    "shorts"
+  ]
+}
