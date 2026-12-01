@@ -123,7 +123,9 @@ export function presetCode(preset, ctx) {
     case "logo-reveal":
       return [
         `tl.fromTo(${q(sel)}, { opacity: 0, scale: ${n(m.scale ?? 0.6)}, rotate: -8 }, { opacity: 1, scale: 1, rotate: 0, duration: ${dur}, ease: ${q(m.ease || "back.out(1.7)")} }, ${at});`,
-        `tl.fromTo(${q(`#${id}-shine`)}, { xPercent: -120 }, { xPercent: 220, duration: 0.8, ease: "power2.inOut" }, ${n(at + dur * 0.7)});`,
+        // shine is 35% wide starting at left:0, so it must travel past 100/35 ≈ 2.9 widths to leave the logo
+        `tl.fromTo(${q(`#${id}-shine`)}, { xPercent: -120, opacity: 1 }, { xPercent: 330, opacity: 1, duration: 0.8, ease: "power2.inOut" }, ${n(at + dur * 0.7)});`,
+        `tl.fromTo(${q(`#${id}-shine`)}, { opacity: 1 }, { opacity: 0, duration: 0.01, immediateRender: false }, ${n(at + dur * 0.7 + 0.8)});`,
       ].join("\n");
     case "cinematic-camera": {
       const d = n(m.duration || Math.max(0.5, layerDur - (m.at || 0)));

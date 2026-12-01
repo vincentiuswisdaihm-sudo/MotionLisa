@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "note": "Profiles are creative direction, NOT provider voice ids. Map each profile to a real voice per provider at configuration time and store the mapping in the project's audio/audio-plan.json. ElevenLabs ids come only from the user's own voice list; Gemini voice names only from the current Gemini TTS docs.",
+  "profiles": [
+    { "id": "LISA-01", "gender": "female", "character": "intelligent, confident, articulate", "pace": "medium (2.3 words/s)", "pitch": "mid", "style": "Bicara jelas dan yakin seperti konsultan yang ramah. Tekanan pada angka dan istilah penting.", "useCases": ["explainer", "product-demo", "b2b"] },
+    { "id": "LISA-02", "gender": "female", "character": "warm, persuasive, approachable", "pace": "medium-slow (2.1 words/s)", "pitch": "mid-low", "style": "Hangat dan meyakinkan, seperti teman yang memberi rekomendasi. Senyum terdengar di suara.", "useCases": ["motion-ads", "faceless-ugc"] },
+    { "id": "NARRATOR-01", "gender": "male", "character": "deep, cinematic", "pace": "slow (1.9 words/s)", "pitch": "low", "style": "Narator sinematik, jeda dramatis sebelum reveal, resonansi dada.", "useCases": ["cinematic-3d", "brand-motion", "documentary"] },
+    { "id": "PRESENTER-01", "gender": "neutral", "character": "professional, clear, neutral", "pace": "medium (2.3 words/s)", "pitch": "mid", "style": "Presenter berita/tutorial yang netral dan jelas, tanpa emosi berlebihan.", "useCases": ["explainer", "data-storytelling", "tutorial"] },
+    { "id": "ENERGETIC-01", "gender": "any", "character": "dynamic, expressive, short-form ads", "pace": "fast (2.6 words/s)", "pitch": "mid-high", "style": "Energik dan cepat untuk iklan pendek, penekanan kuat di hook dan CTA.", "useCases": ["motion-ads", "creative-testing"] }
+  ],
+  "providerMapping": {
+    "gemini": { "configuredAt": "project", "model": "gemini TTS model per HyperFrames media-use (default noted there)", "voices": {} },
+    "elevenlabs": { "configuredAt": "project", "model": "per ElevenLabs docs/account", "voices": {} }
+  }
+}

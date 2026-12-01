@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-01T16:58:35.591Z",
+  "plugin": "motionlisa 1.0.0",
+  "engine": "hyperframes 0.10.4",
+  "renderSeconds": 30.424,
+  "realtimeFactor": 3.8,
+  "output": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "codec": "h264",
+    "pixFmt": "yuv420p",
+    "duration": 8,
+    "sizeBytes": 1219427,
+    "bitRate": 1219427,
+    "audio": {
+      "codec": "aac",
+      "sampleRate": 48000,
+      "channels": 2
+    }
+  },
+  "verification": [
+    {
+      "id": "file-integrity",
+      "status": "PASS",
+      "critical": true,
+      "detail": "video stream h264"
+    },
+    {
+      "id": "resolution",
+      "status": "PASS",
+      "critical": true,
+      "detail": "1920x1080 (harus 1920x1080)"
+    },
+    {
+      "id": "frame-rate",
+      "status": "PASS",
+      "critical": true,
+      "detail": "30 fps (harus 30)"
+    },
+    {
+      "id": "codec",
+      "status": "PASS",
+      "critical": true,
+      "detail": "h264 / yuv420p"
+    },
+    {
+      "id": "pixel-format",
+      "status": "PASS",
+      "critical": false,
+      "detail": "yuv420p (yuv420p paling kompatibel untuk Meta)"
+    },
+    {
+      "id": "duration",
+      "status": "PASS",
+      "critical": true,
+      "detail": "8.000s (harus 8s ±0.1)"
+    },
+    {
+      "id": "audio-track",
+      "status": "PASS",
+      "critical": true,
+      "detail": "audio aac 48000 Hz"
+    }
+  ],
+  "stems": [
+    "mix.wav",
+    "sfx-generated-sfx-hit.wav",
+    "sfx-generated-sfx-whoosh.wav",
+    "sfx-generated-sfx-chime.wav"
+  ],
+  "apiUsage": [],
+  "compositionFingerprint": "abf7d61f0af32776"
+}

@@ -9,6 +9,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { presetCode, exitCode, transitionCode } from "./presets.mjs";
 import { validate, loadSchema } from "./schema.mjs";
+import { probe } from "./media.mjs";
 
 const PLUGIN_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 export const GSAP_VERSION = "3.15.0";
@@ -284,7 +285,7 @@ function sceneFile(scene, ctx) {
     .ml-chart .bar-label { margin-top: 10px; font-weight: 600; opacity: 0.8; }
     .ml-cta .cta-btn { padding: 0.55em 1.3em; font-weight: 900; box-shadow: 0 18px 40px rgba(0,0,0,0.18); }
     .ml-ring { position: absolute; inset: -6%; border: 6px solid; border-radius: 999px; opacity: 0; pointer-events: none; }
-    .ml-shine { position: absolute; top: 0; bottom: 0; width: 35%; background: linear-gradient(100deg, transparent, rgba(255,255,255,0.55), transparent); }
+    .ml-shine { position: absolute; top: 0; bottom: 0; left: 0; width: 35%; mix-blend-mode: soft-light; background: linear-gradient(100deg, transparent, rgba(255,255,255,0.55), transparent); }
     .ml-cursor { position: absolute; left: 0; top: 0; }
     .ml-cursor .cur { display: block; }
     .ml-cursor .click { position: absolute; left: -40px; top: -40px; width: 80px; height: 80px; border: 5px solid; border-radius: 50%; opacity: 0; }
@@ -436,14 +437,29 @@ export function compileManifest(manifest, outDir, opts = {}) {
   const capHost = capOn
     ? `\n      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="${r3(total)}" data-track-index="2" data-track-kind="captions" data-width="${W}" data-height="${H}" style="z-index:50"></div>`
     : "";
-  const laneBase = { voice: 10, music: 11, ambience: 12, sfx: 13, "sfx-generated": 14 };
-  const audio = (m.audio || [])
+  // Audio clips: explicit duration (from the file when omitted, clamped to the film) and greedy lanes per role
+  // so overlapping sounds never share a Studio track (HyperFrames lint duplicate_audio_track).
+  const laneBase = { voice: 10, music: 20, ambience: 30, sfx: 40, "sfx-generated": 50 };
+  const projectDir = opts.assetsDir ? dirname(opts.assetsDir) : null;
+  const tracks = (m.audio || []).map((a) => {
+    let dur = a.duration;
+    if (!dur && projectDir && existsSync(join(projectDir, a.src))) {
+      try {
+        dur = Number(probe(join(projectDir, a.src)).format.duration) - (a.mediaStart || 0);
+      } catch {}
+    }
+    const start = a.start ?? 0;
+    dur = dur ? Math.max(0.05, Math.min(dur, total - start)) : total - start;
+    return { ...a, start, duration: r3(dur) };
+  });
+  for (const role of Object.keys(laneBase)) assignLanes(tracks.filter((t) => t.role === role), laneBase[role]);
+  const audio = tracks
     .map((a) => {
       const attrs = [
-        `id="${a.id}"`, `class="clip"`, `data-start="${r3(a.start ?? 0)}"`, a.duration ? `data-duration="${r3(a.duration)}"` : "",
+        `id="${a.id}"`, `class="clip"`, `data-start="${r3(a.start)}"`, `data-duration="${r3(a.duration)}"`,
         a.mediaStart ? `data-media-start="${r3(a.mediaStart)}"` : "", `data-volume="${r3(a.volume ?? (a.role === "music" ? 0.35 : 1))}"`,
         a.fadeIn ? `data-fade-in="${r3(a.fadeIn)}"` : "", a.fadeOut ? `data-fade-out="${r3(a.fadeOut)}"` : "",
-        `data-track-index="${laneBase[a.role] ?? 15}"`, a.role === "music" ? `data-timeline-role="music"` : "", `data-ml-role="${a.role}"`, `src="${esc(a.src)}"`,
+        `data-track-index="${a.lane}"`, a.role === "music" ? `data-timeline-role="music"` : "", `data-ml-role="${a.role}"`, `src="${esc(a.src)}"`,
       ].filter(Boolean).join(" ");
       return `      <audio ${attrs}></audio>`;
     })

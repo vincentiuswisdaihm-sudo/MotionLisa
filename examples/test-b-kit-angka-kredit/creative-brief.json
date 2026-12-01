@@ -1,0 +1,85 @@
+{
+  "projectId": "20261201-test-b-kit-angka-kredit-guru",
+  "product": {
+    "name": "Kit Angka Kredit dan Kenaikan Pangkat Guru sesuai PermenPANRB 7/2026",
+    "url": "https://katalisa.daekan.id/lp/kit-angka-kredit-kenaikan-pangkat-guru",
+    "price": "Rp149.000 (harga coret Rp700.000), sekali bayar",
+    "mechanism": "23 file siap edit (20 Word dalam 5 folder berurutan + 3 alat Excel) yang mengikuti alur: cek kesiapan → cocokkan data SIASN/e-Kinerja/Dapodik → kumpulkan bukti kinerja → konversi ke angka kredit → susun berkas usul",
+    "usp": "Satu kit berurutan dari pemeriksaan status sampai berkas usul, disusun mengikuti PermenPANRB 7/2026 (berlaku 19 Mei 2026), dengan kalkulator angka kredit Excel"
+  },
+  "objective": "conversion",
+  "audience": {
+    "who": "Guru ASN (PNS/PPPK), pengawas sekolah, penilik, pamong belajar yang sedang/akan mengurus angka kredit dan kenaikan pangkat",
+    "awareness": "problem-aware",
+    "painPoints": [
+      "Masih memakai aturan lama setelah PermenPANRB 21/2024 dicabut",
+      "Data jabatan, pangkat, penugasan tidak cocok antar SIASN, e-Kinerja, Dapodik",
+      "Hitungan angka kredit dan simulasi jenjang tercampur",
+      "Bukti kinerja dan SK tersebar tanpa indeks induk",
+      "Berkas usul dikembalikan karena surat pengantar, daftar lampiran, atau kalender periode"
+    ],
+    "desiredOutcome": "Berkas angka kredit tersusun rapi dan hitungannya bisa ditelusuri sebelum diajukan",
+    "objections": [
+      "Apakah sesuai aturan terbaru?",
+      "Apakah masih harus disesuaikan sendiri?",
+      "Apakah perlu aplikasi khusus atau berlangganan?"
+    ]
+  },
+  "platform": "Meta Ads (Reels/Stories/Feed 9:16)",
+  "positioning": "Kit kerja praktis untuk menyiapkan berkas angka kredit sesuai aturan baru — titik awal yang rapi, bukan pengganti SIASN/SIAPP/e-Kinerja",
+  "emotion": "Lega dan percaya diri: dari bingung aturan baru menjadi punya urutan kerja yang jelas",
+  "angle": "",
+  "framework": "",
+  "hook": "",
+  "facts": {
+    "verified": [
+      { "claim": "Nama produk: Kit Angka Kredit dan Kenaikan Pangkat Guru sesuai PermenPANRB 7/2026, oleh Katalisa Digital", "source": "https://katalisa.daekan.id/lp/kit-angka-kredit-kenaikan-pangkat-guru" },
+      { "claim": "Harga promo Rp149.000, harga normal Rp700.000, sekali bayar tanpa langganan", "source": "https://katalisa.daekan.id/lp/kit-angka-kredit-kenaikan-pangkat-guru" },
+      { "claim": "Isi 23 file: 20 dokumen Word dalam 5 folder (00–04) + 3 alat Excel (E01 kalkulator kinerja→angka kredit & simulasi target, E02 penyesuaian jenjang & cek transisi, E03 tracker pengajuan 12 periode)", "source": "https://katalisa.daekan.id/lp/kit-angka-kredit-kenaikan-pangkat-guru" },
+      { "claim": "Format Word dan Excel biasa, siap edit", "source": "https://katalisa.daekan.id/lp/kit-angka-kredit-kenaikan-pangkat-guru" },
+      { "claim": "Untuk Guru ASN PNS/PPPK, pengawas sekolah, penilik, pamong belajar", "source": "https://katalisa.daekan.id/lp/kit-angka-kredit-kenaikan-pangkat-guru" },
+      { "claim": "LP menyebut PermenPANRB 7/2026 berlaku 19 Mei 2026 dan PermenPANRB 21/2024 dicabut", "source": "https://katalisa.daekan.id/lp/kit-angka-kredit-kenaikan-pangkat-guru" },
+      { "claim": "Hitungan bisa ditelusuri dengan status OK/PERIKSA", "source": "https://katalisa.daekan.id/lp/kit-angka-kredit-kenaikan-pangkat-guru" },
+      { "claim": "Draft adalah titik awal dan perlu disesuaikan dengan data, kebijakan, dan sistem setempat; kit tidak menggantikan SIASN, SIAPP, atau e-Kinerja", "source": "https://katalisa.daekan.id/lp/kit-angka-kredit-kenaikan-pangkat-guru" },
+      { "claim": "Garansi kelengkapan isi: file hilang/tidak bisa dibuka dibantu tim Katalisa Digital", "source": "https://katalisa.daekan.id/lp/kit-angka-kredit-kenaikan-pangkat-guru" }
+    ],
+    "assumptions": [
+      "Tanggal berlaku PermenPANRB 7/2026 (19 Mei 2026) hanya dari LP — perlu dicek ke JDIH KemenPANRB sebelum dipakai sebagai klaim di video",
+      "Rating 4.9/5 di LP tidak punya sumber/jumlah ulasan yang terlihat — JANGAN dipakai",
+      "Bagian testimoni ('APA KATA MEREKA') kosong — JANGAN membuat atau menyiratkan testimoni",
+      "Cara pengiriman file tidak disebut di LP — jangan klaim 'langsung dikirim via WA/email'",
+      "Klaim 'siap diajukan' bertentangan dengan catatan 'perlu disesuaikan' — pakai 'titik awal yang rapi', bukan jaminan lolos"
+    ],
+    "suggestions": [
+      "Tampilkan isi folder 00–04 dan kalkulator E01 sebagai bukti visual (Show–Don't–Tell) memakai mockup/screenshot asli dari LP",
+      "Hook berbasis aturan baru + berkas dikembalikan relevan untuk audiens problem-aware",
+      "Diskon 79% boleh disebut karena tercantum di LP; hindari urgensi waktu palsu (tidak ada batas waktu promo di LP)"
+    ]
+  },
+  "angles": [
+    {
+      "id": "A1",
+      "angle": "Aturan baru, cara lama: PermenPANRB 21/2024 sudah dicabut, tapi banyak draf masih pakai format lama",
+      "hook": "Masih nyusun angka kredit pakai aturan lama?",
+      "hookPattern": "direct-question + problem-recognition",
+      "framework": "PAS",
+      "scores": { "clarity": 5, "relevance": 5, "curiosity": 4, "specificity": 4, "credibility": 4, "visualPotential": 4, "audienceFit": 5 }
+    },
+    {
+      "id": "A2",
+      "angle": "Berkas dikembalikan: masalahnya sering di surat pengantar, daftar lampiran, atau kalender periode — bukan di kinerjamu",
+      "hook": "Berkas kenaikan pangkat dikembalikan lagi?",
+      "hookPattern": "relatable-frustration",
+      "framework": "PAS",
+      "scores": { "clarity": 5, "relevance": 5, "curiosity": 4, "specificity": 4, "credibility": 4, "visualPotential": 5, "audienceFit": 5 }
+    },
+    {
+      "id": "A3",
+      "angle": "Dari folder berantakan ke 5 folder berurutan: tunjukkan isi kit dan kalkulator angka kredit bekerja",
+      "hook": "23 file ini merapikan berkas angka kreditmu dari nol sampai usul.",
+      "hookPattern": "demonstration-first / outcome-first",
+      "framework": "Show–Don't–Tell",
+      "scores": { "clarity": 4, "relevance": 4, "curiosity": 3, "specificity": 5, "credibility": 5, "visualPotential": 5, "audienceFit": 4 }
+    }
+  ]
+}

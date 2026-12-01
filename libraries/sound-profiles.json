@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "routingPriority": ["local-library", "openverse-recorded", "real-sfx", "earshot-generated", "manual-request"],
+  "mix": { "voice": 1.0, "musicAlone": 0.35, "musicUnderVoice": 0.22, "sfx": 0.7, "targetLUFS": -14, "maxTruePeakDBFS": -1 },
+  "profiles": [
+    { "id": "dr-ads-punchy", "music": "upbeat 115-128 BPM, minimal vocals", "sfx": ["whoosh on scene cut", "pop on text/item entry", "ding on CTA"], "useFor": ["motion-ads", "kinetic-typography"] },
+    { "id": "saas-clean", "music": "light electronic 100-110 BPM", "sfx": ["soft UI click", "keyboard taps", "subtle swoosh"], "useFor": ["product-demo"] },
+    { "id": "explainer-friendly", "music": "acoustic/marimba 90-105 BPM", "sfx": ["pop", "paper", "soft chime"], "useFor": ["explainer", "character-animation"] },
+    { "id": "cinematic", "music": "pads + pulse, build to hit", "sfx": ["riser", "impact", "sub drop"], "useFor": ["cinematic-3d", "product-reveal"] },
+    { "id": "sonic-logo", "music": "none or 2-4 s sting", "sfx": ["custom chime/sting (Earshot)", "shimmer"], "useFor": ["brand-motion"] },
+    { "id": "data-neutral", "music": "minimal pulse 95-110 BPM", "sfx": ["tick on counters", "soft swish on bars"], "useFor": ["data-storytelling"] }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "motionlisa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MotionLisa — AI Creative & Motion Production Engine (Claude Code plugin) by Katalisa Labs",
+  "engines": { "node": ">=22.19" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "claude plugin validate .",
+    "doctor": "node scripts/ml.mjs doctor --deep"
+  },
+  "license": "UNLICENSED"
+}

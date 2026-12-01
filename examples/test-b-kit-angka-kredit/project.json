@@ -1,0 +1,132 @@
+{
+  "id": "20261201-test-b-kit-angka-kredit-guru",
+  "name": "Test B KIT Angka Kredit Guru",
+  "createdAt": "2026-12-01T16:59:57.399Z",
+  "phase": "STRATEGY",
+  "config": {
+    "duration": 30,
+    "format": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "modes": [
+      "motion-ads",
+      "product-demo"
+    ],
+    "scriptMode": "collaborative",
+    "workflow": "audio-first",
+    "visualStyle": "modern-dr-ads",
+    "voiceProvider": "gemini",
+    "voiceProfile": "",
+    "language": "id-ID",
+    "platform": "meta-ads",
+    "objective": "conversion",
+    "skipGates": []
+  },
+  "gates": {
+    "1": {
+      "status": "awaiting-approval",
+      "at": "2026-12-01T17:00:44.526Z",
+      "note": "3 angle siap dipilih"
+    },
+    "2": {
+      "status": "pending"
+    },
+    "3": {
+      "status": "pending"
+    },
+    "4": {
+      "status": "pending"
+    }
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief/creative-brief.json",
+      "hash": "b8e4b0b221b62930",
+      "recordedAt": "2026-12-01T17:00:44.388Z",
+      "upstream": {},
+      "version": 1
+    },
+    "strategy": {
+      "path": "strategy/creative-strategy.md",
+      "hash": "0b2174d78607b3bd",
+      "recordedAt": "2026-12-01T17:00:44.428Z",
+      "upstream": {
+        "brief": "b8e4b0b221b62930"
+      },
+      "version": 1
+    }
+  },
+  "approvals": {
+    "paidApi": [],
+    "externalActions": []
+  },
+  "assets": [],
+  "errors": [
+    {
+      "at": "2026-12-01T17:00:39.806Z",
+      "step": "record brief",
+      "message": "brief/creative-brief.json fails creative-brief schema:\n  $.angle: shorter than 1"
+    }
+  ],
+  "renders": [],
+  "history": [
+    {
+      "at": "2026-12-01T16:59:57.399Z",
+      "type": "created",
+      "config": {
+        "duration": 30,
+        "format": "9:16",
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "modes": [
+          "motion-ads",
+          "product-demo"
+        ],
+        "scriptMode": "collaborative",
+        "workflow": "audio-first",
+        "visualStyle": "modern-dr-ads",
+        "voiceProvider": "gemini",
+        "voiceProfile": "",
+        "language": "id-ID",
+        "platform": "meta-ads",
+        "objective": "conversion",
+        "skipGates": []
+      }
+    },
+    {
+      "at": "2026-12-01T17:00:39.807Z",
+      "type": "error",
+      "step": "record brief"
+    },
+    {
+      "at": "2026-12-01T17:00:44.388Z",
+      "type": "artifact",
+      "name": "brief",
+      "hash": "b8e4b0b221b62930",
+      "changed": true
+    },
+    {
+      "at": "2026-12-01T17:00:44.428Z",
+      "type": "artifact",
+      "name": "strategy",
+      "hash": "0b2174d78607b3bd",
+      "changed": true
+    },
+    {
+      "at": "2026-12-01T17:00:44.470Z",
+      "type": "phase",
+      "from": "DRAFT",
+      "to": "STRATEGY"
+    },
+    {
+      "at": "2026-12-01T17:00:44.526Z",
+      "type": "gate",
+      "gate": 1,
+      "status": "awaiting-approval",
+      "note": "3 angle siap dipilih"
+    }
+  ],
+  "updatedAt": "2026-12-01T17:00:44.526Z"
+}

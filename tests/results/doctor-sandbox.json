@@ -1,0 +1,144 @@
+{
+  "dataDir": "/home/claude/work/ml-data",
+  "rows": [
+    {
+      "id": "node",
+      "required": true,
+      "status": "VERIFIED",
+      "detail": "v22.23.5 (butuh ≥22.19)"
+    },
+    {
+      "id": "python3",
+      "required": false,
+      "status": "VERIFIED",
+      "detail": "Python 3.13.18"
+    },
+    {
+      "id": "hyperframes-cli",
+      "required": true,
+      "status": "VERIFIED",
+      "detail": "0.10.4"
+    },
+    {
+      "id": "hyperframes-skills",
+      "required": true,
+      "status": "INSTALLED",
+      "detail": "skills/hyperframes/skills/hyperframes/SKILL.md"
+    },
+    {
+      "id": "gsap",
+      "required": false,
+      "status": "INSTALLED",
+      "detail": "vendor/gsap.min.js"
+    },
+    {
+      "id": "gsap-skills",
+      "required": false,
+      "status": "INSTALLED",
+      "detail": "skills/gsap/skills/gsap-timeline/SKILL.md"
+    },
+    {
+      "id": "animate",
+      "required": false,
+      "status": "INSTALLED",
+      "detail": "skills/emil/skills/animation-vocabulary/SKILL.md"
+    },
+    {
+      "id": "claude-design-skills",
+      "required": false,
+      "status": "INSTALLED",
+      "detail": "skills/claudedesign/plugins/bundles/core-3d-animation/skills/threejs-webgl/SKILL.md"
+    },
+    {
+      "id": "text-to-lottie",
+      "required": false,
+      "status": "INSTALLED",
+      "detail": "tools/lottie/skills/text-to-lottie/SKILL.md"
+    },
+    {
+      "id": "wiggle",
+      "required": false,
+      "status": "INSTALLED",
+      "detail": "tools/wiggle/SKILL.md"
+    },
+    {
+      "id": "real-sfx",
+      "required": false,
+      "status": "NEEDS_CONFIGURATION",
+      "detail": "terpasang; hanya uisfx CC0 (belum ada library SFX pribadi)"
+    },
+    {
+      "id": "earshot",
+      "required": false,
+      "status": "INSTALLED",
+      "detail": "venvs/earshot/bin/earshot"
+    },
+    {
+      "id": "gemini-tts",
+      "required": false,
+      "status": "NEEDS_CONFIGURATION",
+      "detail": "set GEMINI_API_KEY atau GOOGLE_API_KEY di environment"
+    },
+    {
+      "id": "elevenlabs",
+      "required": false,
+      "status": "NEEDS_CONFIGURATION",
+      "detail": "set ELEVENLABS_API_KEY di environment"
+    },
+    {
+      "id": "openverse",
+      "required": false,
+      "status": "AVAILABLE",
+      "detail": "lewat hyperframes media-use (SFX/BGM retrieval)"
+    },
+    {
+      "id": "ffmpeg",
+      "required": true,
+      "status": "VERIFIED",
+      "detail": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+    },
+    {
+      "id": "ffprobe",
+      "required": true,
+      "status": "VERIFIED",
+      "detail": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers"
+    },
+    {
+      "id": "yt-dlp",
+      "required": false,
+      "status": "OPTIONAL",
+      "detail": "tidak ditemukan"
+    },
+    {
+      "id": "chrome (hyperframes)",
+      "required": true,
+      "status": "VERIFIED",
+      "detail": "✓ Chrome           env: /usr/bin/google-chrome"
+    }
+  ],
+  "hyperframesDoctor": [
+    "✓ Version          0.10.4 (latest)",
+    "✓ CLI binary       npx / bunx (temporary cache) · /home/claude/.npm/_npx/9b9022418ed48339/node_modules/hyperframes/bin/hyperframes.mjs",
+    "✓ Node.js          v22.23.5 (linux x64)",
+    "✓ CPU              2 cores · Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "✓ Memory           7.8 GB total · 7.1 GB available",
+    "✓ Disk             26.6 GB free",
+    "✓ Frames cache     /tmp/hyperframes-extract-cache-0 · 26.6 GB free at /tmp/hyperframes-extract-cache-0 · default",
+    "✓ Archive extractor unzip",
+    "✓ Settings lock    Not locked",
+    "✓ /dev/shm         8023 MB",
+    "✓ Environment      non-TTY",
+    "✗ whisper-cpp      Not found (optional — needed for transcription)",
+    "✗ TTS (Kokoro)     Not installed (optional — local voice fallback)",
+    "✗ BGM (MusicGen)   Not installed (optional — local music fallback)",
+    "✓ onnxruntime-node Not installed (installs on first use)",
+    "✓ @google/genai    Not installed (installs on first use)",
+    "✓ FFmpeg           ffmpeg 6.1.1-3ubuntu5 at /usr/local/bin/ffmpeg; loudness numbers are only comparable on 8.0.1",
+    "✓ FFprobe          ffprobe 6.1.1-3ubuntu5 at /usr/bin/ffprobe",
+    "✓ Chrome           env: /usr/bin/google-chrome",
+    "✓ Docker           Docker version 29.9.3, build 5457199",
+    "✗ Docker running   Not running"
+  ],
+  "ready": true,
+  "blocked": []
+}

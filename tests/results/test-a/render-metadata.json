@@ -1,0 +1,65 @@
+{
+  "at": "2026-12-01T16:47:05.224Z",
+  "plugin": "motionlisa 1.0.0",
+  "engine": "hyperframes 0.10.4",
+  "renderSeconds": 35.419,
+  "realtimeFactor": 2.36,
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "pixFmt": "yuv420p",
+    "duration": 15,
+    "sizeBytes": 1666150,
+    "bitRate": 888613,
+    "audio": null
+  },
+  "verification": [
+    {
+      "id": "file-integrity",
+      "status": "PASS",
+      "critical": true,
+      "detail": "video stream h264"
+    },
+    {
+      "id": "resolution",
+      "status": "PASS",
+      "critical": true,
+      "detail": "1080x1920 (harus 1080x1920)"
+    },
+    {
+      "id": "frame-rate",
+      "status": "PASS",
+      "critical": true,
+      "detail": "30 fps (harus 30)"
+    },
+    {
+      "id": "codec",
+      "status": "PASS",
+      "critical": true,
+      "detail": "h264 / yuv420p"
+    },
+    {
+      "id": "pixel-format",
+      "status": "PASS",
+      "critical": false,
+      "detail": "yuv420p (yuv420p paling kompatibel untuk Meta)"
+    },
+    {
+      "id": "duration",
+      "status": "PASS",
+      "critical": true,
+      "detail": "15.000s (harus 15s ±0.1)"
+    },
+    {
+      "id": "audio-track",
+      "status": "PASS",
+      "critical": true,
+      "detail": "tanpa audio (sesuai rencana)"
+    }
+  ],
+  "stems": [],
+  "apiUsage": [],
+  "compositionFingerprint": "10071635d3d981e0"
+}

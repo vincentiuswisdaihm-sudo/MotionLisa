@@ -1,27 +1,29 @@
-# Integration Status — MotionLisa v1.0
+# Integration Status — MotionLisa v1.0.0
 
-Status per 2026-12-01 (akhir Phase 0). Legenda: AVAILABLE · INSTALLED · VERIFIED · NEEDS_INSTALLATION · NEEDS_CONFIGURATION · INCOMPATIBLE · OPTIONAL · BLOCKED.
+Diperbarui 2026-12-02 setelah implementasi & pengujian. Status env: AVAILABLE · INSTALLED · VERIFIED ·
+NEEDS_INSTALLATION · NEEDS_CONFIGURATION · INCOMPATIBLE · OPTIONAL · BLOCKED.
+Tahap: Planned · Implemented · Tested · Verified · Blocked.
 
-Tahap implementasi: **Planned** (belum ada kode) untuk semua baris. Tidak ada integrasi yang diklaim berfungsi.
-
-| Integrasi | Peran di MotionLisa | Status Mac | Status sandbox | Prioritas | Tahap |
+| Integrasi | Peran | Sandbox (uji) | Mac pengguna | Tahap | Bukti |
 |---|---|---|---|---|---|
-| HyperFrames (plugin + CLI) | Satu-satunya engine komposisi & render | NEEDS_INSTALLATION · **BLOCKED** (disk penuh) | NEEDS_INSTALLATION · **BLOCKED** (eksekusi CLI butuh izin) | Wajib | Planned |
-| HyperFrames `media-use` (TTS, SFX Openverse, BGM, transcribe) | Voice + sound backbone | NEEDS_INSTALLATION | NEEDS_INSTALLATION | Wajib | Planned |
-| FFmpeg / FFprobe | Mixing, verifikasi output | AVAILABLE (8.0.1) | AVAILABLE (6.1.1) | Wajib | Planned |
-| Chrome headless (bundled HyperFrames) | Render frame | NEEDS_INSTALLATION (cek kompatibilitas macOS 12) | AVAILABLE (Chrome for Testing 158) | Wajib | Planned |
-| Node.js | Runtime CLI & script MotionLisa | AVAILABLE (24.21) | AVAILABLE (22.23) | Wajib | Planned |
-| GSAP Skills (core, timeline, utils) | Motion presets | NEEDS_INSTALLATION | NEEDS_INSTALLATION | Tinggi | Planned |
-| Openverse | Musik/SFX/visual berlisensi | AVAILABLE via HyperFrames (tanpa akun) | AVAILABLE via HyperFrames | Tinggi | Planned |
-| Gemini TTS | Voice-over opsional | NEEDS_CONFIGURATION (API key di env, berbayar) | NEEDS_CONFIGURATION | Opsional | Planned |
-| ElevenLabs | Voice-over opsional | NEEDS_CONFIGURATION (API key, berbayar); MCP terhubung di claude.ai | NEEDS_CONFIGURATION | Opsional | Planned |
-| Real SFX | SFX rekaman asli | NEEDS_INSTALLATION + NEEDS_CONFIGURATION (library suara kosong) | NEEDS_INSTALLATION | Opsional | Planned |
-| Earshot | SFX sintetis / sonic branding | NEEDS_INSTALLATION (Python venv; cek wheel 3.14) | NEEDS_INSTALLATION | Opsional | Planned |
-| Animate (Emil) | Referensi prinsip motion | OPTIONAL (referensi) | OPTIONAL | Rendah | Planned |
-| Three.js | Mode 04 3D Cinematic | OPTIONAL (via registry HyperFrames) | OPTIONAL | Sedang | Planned |
-| Text-to-Lottie | Lottie kustom | OPTIONAL (butuh player Skottie) | OPTIONAL | Rendah | Planned |
-| Wiggle | Animasi logo → Lottie | OPTIONAL (Python venv) | OPTIONAL | Sedang (Mode 07) | Planned |
-| Claude Design Skills | Skill 3D/animasi web | OPTIONAL (selektif / dilewati) | OPTIONAL | Rendah | Planned |
-| yt-dlp | Ambil video referensi sah | AVAILABLE | NEEDS_INSTALLATION | Opsional | Planned |
-| HyperFrames `cloud render` / `lambda` / Studio Pro | — | **Tidak dipakai** (berbayar, bertentangan dengan local-first) | — | — | Diblok tanpa izin |
-| Google Flow / Veo / Sora / Kling / Remotion | — | **Dikecualikan** | — | — | — |
+| HyperFrames CLI 0.10.4 | Engine render tunggal | VERIFIED | BLOCKED (disk penuh) | **Verified** | Test A & C dirender, `doctor` ✓ |
+| HyperFrames skills (9292cfb) | Kontrak, media-use, registry | INSTALLED | NEEDS_INSTALLATION | Implemented | dibaca skill on-demand |
+| Chrome (HyperFrames) | Capture frame | VERIFIED | NEEDS_INSTALLATION (cek macOS 12) | Verified | `hyperframes doctor` ✓ |
+| FFmpeg / FFprobe | Verifikasi, loudness, stems | VERIFIED (6.1.1) | AVAILABLE (8.0.1) | **Verified** | verifikasi Test A & C |
+| GSAP 3.15.0 (vendor lokal) | Runtime animasi | INSTALLED | NEEDS_INSTALLATION | **Verified** | 16 preset dirender |
+| GSAP skills (aed9cfd) | Referensi | INSTALLED | NEEDS_INSTALLATION | Implemented | — |
+| Animate / Emil (cdc447a) | Prinsip motion | INSTALLED | NEEDS_INSTALLATION | Implemented (referensi) | — |
+| Claude Design Skills (1da73fe) | Three.js, Lottie | INSTALLED | NEEDS_INSTALLATION | Implemented | belum dipakai di render |
+| Text-to-Lottie (3c72912) | Authoring Lottie | INSTALLED (npm install OK) | NEEDS_INSTALLATION | Implemented | player belum dijalankan |
+| Wiggle (134544b) | Logo → Lottie | INSTALLED · **INCOMPATIBLE (MP4 export)** | NEEDS_INSTALLATION | **Tested (partial)** | Lottie valid, GIF OK, MP4 gagal → fallback WebM (Test C) |
+| Earshot (7a7f7c5) | SFX sintetis / sonic logo | INSTALLED | NEEDS_INSTALLATION | **Verified** | 3 SFX dipakai di Test C |
+| Real SFX (edbefcb) | SFX rekaman | NEEDS_CONFIGURATION (uisfx CC0 saja) | NEEDS_INSTALLATION | Implemented | belum ada library pribadi |
+| Openverse | Musik/SFX berlisensi | AVAILABLE (via media-use) | AVAILABLE | Implemented | belum diuji retrieval nyata |
+| Gemini TTS | Voice-over (berbayar) | NEEDS_CONFIGURATION | NEEDS_CONFIGURATION | Implemented (routing) | butuh `GEMINI_API_KEY` + persetujuan biaya |
+| ElevenLabs | Voice-over (berbayar) | NEEDS_CONFIGURATION | NEEDS_CONFIGURATION | Implemented (routing) | butuh `ELEVENLABS_API_KEY` + persetujuan biaya |
+| Transkripsi lokal (whisper.cpp/Parakeet) | Word timings, caption | NEEDS_INSTALLATION | NEEDS_INSTALLATION | Planned | `hyperframes doctor` menandai belum ada |
+| yt-dlp | Referensi sah | OPTIONAL (tidak ada) | AVAILABLE | Optional | — |
+| HyperFrames cloud/lambda, HeyGen berbayar | — | Diblok tanpa izin | — | — | kebijakan |
+| Google Flow / Veo / Sora / Kling / Remotion | — | Dikecualikan | — | — | prinsip v1 |
+
+Tidak ada integrasi yang diklaim berfungsi tanpa bukti di kolom terakhir.

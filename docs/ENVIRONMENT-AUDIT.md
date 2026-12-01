@@ -46,7 +46,7 @@ Tidak ada konflik nama dengan `motionlisa`. Plugin `plugin-dev` sudah ada → bi
 | FFmpeg / FFprobe | 6.1.1 | ✅ |
 | Browser | Google Chrome for Testing 158 | ✅ |
 | Jaringan | GitHub + registry npm/pip (allowlist) | ✅ |
-| HyperFrames CLI | Probe `npx hyperframes doctor` **ditolak oleh permission guard** sesi ini | ⛔ NOT VERIFIED |
+| HyperFrames CLI | 0.10.4 via npx — `doctor` lulus (Chrome, FFmpeg, disk, memori) setelah izin Anda | ✅ VERIFIED (2026-12-01) |
 | Persistensi | File hilang saat sesi berakhir | ⚠️ hanya untuk dev/test, bukan penyimpanan project |
 
 ## 3. Kapabilitas yang sudah ada di akun Claude pengguna (claude.ai)
@@ -67,5 +67,5 @@ Relevan untuk aturan "jangan membangun ulang kapabilitas yang sudah ada":
 ## 4. Kesimpulan audit
 
 1. **Mac tidak bisa dipakai untuk build/render sampai storage dibebaskan** (blocker #1).
-2. Cloud sandbox layak untuk development + uji render, tetapi eksekusi CLI HyperFrames butuh izin eksplisit Anda (blocker #2).
+2. Cloud sandbox dipakai untuk development dan uji render (disetujui); Test A & C dirender di sana. Folder sandbox tidak permanen — kode disimpan di GitHub.
 3. Spesifikasi Mac (Intel, 8 GB, macOS 12) cukup untuk render tunggal, tidak cocok untuk batch Creative Factory besar → pertimbangkan VPS Hermes sebagai render node.

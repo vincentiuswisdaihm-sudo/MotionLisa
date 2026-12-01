@@ -1,6 +1,9 @@
 {
   "name": "katalisa-labs",
-  "owner": { "name": "Katalisa Labs" },
+  "owner": {
+    "name": "Katalisa Labs"
+  },
+  "description": "Katalisa Labs plugins \u2014 MotionLisa: AI creative & motion production engine (HyperFrames, render lokal)",
   "plugins": [
     {
       "name": "motionlisa",

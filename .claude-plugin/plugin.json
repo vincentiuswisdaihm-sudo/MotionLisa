@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "AI Creative & Motion Production Engine — dari creative brief ke video siap iklan. Strategi, script, storyboard, lalu render lokal dengan HyperFrames (tanpa API video generatif).",
   "author": { "name": "Katalisa Labs" },
-  "license": "Apache-2.0",
+  "license": "LicenseRef-Katalisa-Proprietary",
   "keywords": ["video", "motion-graphics", "hyperframes", "gsap", "ads", "creative-director", "indonesia"],
   "network": { "hosts": ["registry.npmjs.org", "cdn.jsdelivr.net", "fonts.googleapis.com", "fonts.gstatic.com", "api.openverse.org", "github.com", "generativelanguage.googleapis.com", "api.elevenlabs.io"] }
 }
